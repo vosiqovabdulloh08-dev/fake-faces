@@ -1,84 +1,83 @@
-# Чужие лица
+# Fake Faces (Чужие лица)
 
-3D-вестерн про охотника за головами. Роботы-беглецы надели лица жителей городка. Найди их по приметам, догони, подстрели и арестуй.
+A 3D western about a bounty hunter. Runaway robots have put on the faces of the townspeople. Find them by their signs, chase them down, shoot and arrest them.
 
-**Автор:** Abdulloh
+**Created by Abdulloh** ([@vosiqovabdulloh08-dev](https://github.com/vosiqovabdulloh08-dev))
 
-![Главное меню](docs/title.jpg)
+![Main menu](docs/title.jpg)
 
-## Об игре
+## Download and play
+
+1. Open [Releases](../../releases/latest) and download `FakeFaces-Windows.zip`.
+2. Unpack the whole archive.
+3. Run `FakeFaces.exe`.
+
+Windows may show a blue "Unknown publisher" window, because the game has no paid signature. Press "More info", then "Run anyway".
+
+The game runs on 64-bit Windows 10 and 11. The text and voices in the game are in Russian.
+
+## Controls
+
+| Key | Action |
+|---|---|
+| Arrows | Walk |
+| Shift | Run, on the horse: trot and gallop |
+| 1 | Accuse, shoot, arrest |
+| Q | Scanner |
+| 2 | Get on or off the horse |
+| Space | Roll |
+| Esc | Pause |
+
+## What is inside
+
+- **Three contracts.** A poster shows three signs of the runaway: for example, he limps, his hand sparks, he backs away from the well. The robot has all three, an ordinary person may have one. A mistake costs you money and trust.
+- **A chase.** The robot runs for the gates. You have to catch up and hit it several times.
+- **Nine townspeople** with their own looks, walk and voice. The lines are recordings of real people.
+- **Horse riding** with four gaits: walk, trot, canter and gallop. Each one has its own order of hooves and length of step.
+- **A valley outside the gates:** a race through 8 flags, a shooting range with 9 pots, 3 chests, a ranch, a camp and an oasis.
 
 | | |
 |---|---|
-| Жанр | приключение, наблюдение и погоня, вид от третьего лица |
-| Платформа | Windows 10 и 11, 64 бита |
-| Язык игры | русский |
-| Движок | Unity 6 (6000.6.12f1), графика URP |
-| Язык программирования | C# (около 1500 строк) |
-| Скрипты для моделей | Python в Blender |
-| Интерфейс | Unity UI Toolkit (UXML и USS) |
-| Время разработки | 2 дня, 17 и 18 декабря 2026 года |
+| ![Chase](docs/chase.jpg) | ![Gallop](docs/gallop.jpg) |
+| ![Town](docs/town.jpg) | ![Valley](docs/valley.jpg) |
 
-## Что есть в игре
-
-- **Три контракта.** На плакате три приметы беглеца: например, хромает, искрит рука, пятится от колодца. У робота есть все три, у обычного жителя может быть одна. Ошибка стоит денег и доверия.
-- **Погоня.** Робот убегает к воротам, его надо догнать и попасть в него несколько раз.
-- **Девять жителей** со своей внешностью, походкой и голосом. Реплики записаны живыми людьми.
-- **Езда на лошади.** Четыре аллюра: шаг, рысь, кентер и галоп. У каждого свой порядок копыт и длина шага.
-- **Долина за воротами.** Скачки на 8 флагов, тир с 9 горшками, 3 сундука, ранчо, лагерь и оазис.
-- **Физика предметов** на Jolt Physics: бочки, ящики и горшки падают и раскатываются.
+## How it was made
 
 | | |
 |---|---|
-| ![Погоня](docs/chase.jpg) | ![Галоп](docs/gallop.jpg) |
-| ![Городок](docs/town.jpg) | ![Долина](docs/valley.jpg) |
+| Time | 2 days, 17 and 18 December 2026 |
+| Engine | Unity 6 (6000.6.12f1) with the Universal Render Pipeline |
+| Main language | **C#**, about 1,500 lines |
+| Also | **Python** for models and movements in Blender, **UXML and USS** for the screens |
+| 3D models | Blender: the hero, the horse, houses, rocks and the horse's movements |
+| Townspeople | Based on MakeHuman |
+| Movements | CMU Motion Capture and Mesh2Motion: recordings of real people |
+| Physics | Jolt Physics through com.seep.jolt: barrels, crates and pots fall and roll |
+| Path finding | Unity's navigation, used by the townspeople |
+| Models, materials, sounds | Poly Haven, Kenney, Wikimedia Commons |
+| Voices | Tatoeba and RESD |
+| Music | Kevin MacLeod |
 
-## Как запустить
+All authors and licences: [АВТОРЫ.md](АВТОРЫ.md) (in Russian).
 
-1. Открой раздел **Releases** справа на этой странице и скачай `FakeFaces-Windows.zip`.
-2. Распакуй архив целиком в любую папку.
-3. Запусти `FakeFaces.exe`.
+### Where to look in the code
 
-## Управление
-
-| Клавиша | Действие |
+| Folder | What is inside |
 |---|---|
-| Стрелки | ходьба |
-| Shift | бег, на лошади рысь и галоп |
-| 1 | обвинить, стрелять, арестовать |
-| Q | сканер |
-| 2 | сесть на лошадь, слезть |
-| Пробел | перекат |
-| Esc | пауза |
+| `Assets/Scripts/Core` | The rules, the hero, the townspeople, the horse, the valley |
+| `Assets/Scripts/Crafted` | Effects, sound and on-screen hints |
+| `Assets/Editor` | Builds the scene and the game |
+| `Assets/Art`, `Assets/Sound`, `Assets/UI` | Models, sounds, screens |
+| `Tools` | Some of the Blender scripts for models and movements, for reference |
 
-## Что использовано
+### Open the project
 
-- **Unity 6**: сама игра, свет, звук, анимация и поиск пути для жителей.
-- **Blender**: герой, лошадь, дома, скалы и движения лошади.
-- **Jolt Physics** (через пакет com.seep.jolt): физика предметов.
-- **MakeHuman**: основа для жителей.
-- **CMU Motion Capture и Mesh2Motion**: записи движений настоящих людей.
-- **Poly Haven, Kenney, Wikimedia Commons**: модели, материалы и звуки.
-- **Tatoeba и RESD**: записи живых голосов.
-- **Kevin MacLeod**: музыка.
+Open the folder in Unity 6000.6.12f1. The game scene is `Assets/Scenes/Crafted.unity`.
 
-Полный список авторов и лицензий: [АВТОРЫ.md](АВТОРЫ.md).
+The hero's model (`Assets/Art/Hero`) is not in the project, because it is a personal model of the author. To play, download the finished game from [Releases](../../releases/latest).
 
-## Где что лежит
+## Rights
 
-| Папка | Что внутри |
-|---|---|
-| `Assets/Scripts/Core` | правила игры, герой, жители, лошадь, долина |
-| `Assets/Scripts/Crafted` | эффекты, звук и экранные подсказки |
-| `Assets/Editor` | сборка сцены и игры |
-| `Assets/Art`, `Assets/Sound`, `Assets/UI` | модели, звуки, интерфейс |
-| `Tools` | часть скриптов Blender, которыми делались модели и движения (для справки) |
+The game code and the hero's model: © 2026 Abdulloh. The hero's face belongs to the author and may not be used outside the game.
 
-Чтобы открыть проект, нужен Unity 6000.6.12f1. Игровая сцена: `Assets/Scenes/Crafted.unity`.
-
-Модели героя (`Assets/Art/Hero`) в проекте нет: это личная модель автора. Чтобы сыграть, скачай готовую игру из раздела **Releases**.
-
-## Права
-
-Код игры и модель героя: © 2026 Abdulloh. Лицо героя принадлежит автору, использовать его отдельно от игры нельзя.
-У чужих материалов свои лицензии, они перечислены в [АВТОРЫ.md](АВТОРЫ.md). Часть голосов имеет лицензию CC BY-NC 4.0, поэтому игра некоммерческая: продавать её с этими голосами нельзя.
+Other people's materials have their own licences, listed in [АВТОРЫ.md](АВТОРЫ.md). Some of the voices are under CC BY-NC 4.0, so the game is non-commercial: it may not be sold with these voices.
