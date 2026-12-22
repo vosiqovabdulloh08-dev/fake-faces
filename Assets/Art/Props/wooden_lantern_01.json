@@ -1,0 +1,42 @@
+{
+ "mats": [
+  {
+   "name": "wooden_lantern_01",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "metal": 0.0,
+   "smooth": 0.5,
+   "base": "wooden_lantern_01_diff_b.png",
+   "normal": "wooden_lantern_01_nor_gl_n.png",
+   "mask": "wooden_lantern_01_metal-wooden_lantern_01_rough_m.png",
+   "cut": false,
+   "glow": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "wooden_lantern_01_glass",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "metal": 0.0,
+   "smooth": 0.5,
+   "base": "Image_5_b.png",
+   "normal": "wooden_lantern_01_glass_nor_gl_n.png",
+   "mask": "wooden_lantern_01_glass_metal-wooden_lantern_01_glass_rough_m.png",
+   "cut": true,
+   "glow": [
+    0,
+    0,
+    0
+   ]
+  }
+ ]
+}

@@ -1,0 +1,118 @@
+{
+ "mats": [
+  {
+   "name": "T_Brown",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "metal": 0.0,
+   "smooth": 0.19999998807907104,
+   "base": "weathered_brown_planks_baseColor_b.png",
+   "normal": "weathered_brown_planks_normal_n.png",
+   "mask": "weathered_brown_planks_arm_m.png",
+   "cut": false,
+   "glow": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "T_Cream",
+   "color": [
+    0.800000011920929,
+    0.6600000262260437,
+    0.41999998688697815
+   ],
+   "metal": 0.0,
+   "smooth": 0.050000011920928955,
+   "base": "",
+   "normal": "",
+   "mask": "",
+   "cut": false,
+   "glow": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "T_Ink",
+   "color": [
+    0.05000000074505806,
+    0.029999999329447746,
+    0.019999999552965164
+   ],
+   "metal": 0.0,
+   "smooth": 0.10000002384185791,
+   "base": "",
+   "normal": "",
+   "mask": "",
+   "cut": false,
+   "glow": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "T_Iron",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "metal": 0.0,
+   "smooth": 0.19999998807907104,
+   "base": "rusty_corrugated_iron_baseColor_b.png",
+   "normal": "rusty_corrugated_iron_normal_n.png",
+   "mask": "rusty_corrugated_iron_arm_m.png",
+   "cut": false,
+   "glow": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "T_Paper",
+   "color": [
+    0.6200000047683716,
+    0.5,
+    0.33000001311302185
+   ],
+   "metal": 0.0,
+   "smooth": 0.050000011920928955,
+   "base": "",
+   "normal": "",
+   "mask": "",
+   "cut": false,
+   "glow": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "T_Weathered",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "metal": 0.0,
+   "smooth": 0.19999998807907104,
+   "base": "weathered_planks_baseColor_b.png",
+   "normal": "weathered_planks_normal_n.png",
+   "mask": "weathered_planks_arm_m.png",
+   "cut": false,
+   "glow": [
+    0,
+    0,
+    0
+   ]
+  }
+ ]
+}

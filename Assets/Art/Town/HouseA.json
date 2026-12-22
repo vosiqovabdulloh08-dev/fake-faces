@@ -1,0 +1,213 @@
+{
+ "mats": [
+  {
+   "name": "T_Brown",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "metal": 0.0,
+   "smooth": 0.19999998807907104,
+   "base": "weathered_brown_planks_baseColor_b.png",
+   "normal": "weathered_brown_planks_normal_n.png",
+   "mask": "weathered_brown_planks_arm_m.png",
+   "cut": false,
+   "glow": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "T_Dark",
+   "color": [
+    0.012000000104308128,
+    0.009999999776482582,
+    0.008999999612569809
+   ],
+   "metal": 0.0,
+   "smooth": 0.0,
+   "base": "",
+   "normal": "",
+   "mask": "",
+   "cut": false,
+   "glow": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "T_Glass",
+   "color": [
+    0.05000000074505806,
+    0.04500000178813934,
+    0.03999999910593033
+   ],
+   "metal": 0.0,
+   "smooth": 0.880000002682209,
+   "base": "",
+   "normal": "",
+   "mask": "",
+   "cut": false,
+   "glow": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "T_Grey",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "metal": 0.0,
+   "smooth": 0.19999998807907104,
+   "base": "wood_planks_grey_baseColor_b.png",
+   "normal": "wood_planks_grey_normal_n.png",
+   "mask": "wood_planks_grey_arm_m.png",
+   "cut": false,
+   "glow": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "T_Ink",
+   "color": [
+    0.05000000074505806,
+    0.029999999329447746,
+    0.019999999552965164
+   ],
+   "metal": 0.0,
+   "smooth": 0.10000002384185791,
+   "base": "",
+   "normal": "",
+   "mask": "",
+   "cut": false,
+   "glow": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "T_Iron",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "metal": 0.0,
+   "smooth": 0.19999998807907104,
+   "base": "rusty_corrugated_iron_baseColor_b.png",
+   "normal": "rusty_corrugated_iron_normal_n.png",
+   "mask": "rusty_corrugated_iron_arm_m.png",
+   "cut": false,
+   "glow": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "T_Lit",
+   "color": [
+    0.8999999761581421,
+    0.5,
+    0.20000000298023224
+   ],
+   "metal": 0.0,
+   "smooth": 0.699999988079071,
+   "base": "",
+   "normal": "",
+   "mask": "",
+   "cut": false,
+   "glow": [
+    1.0,
+    0.550000011920929,
+    0.2199999988079071
+   ]
+  },
+  {
+   "name": "T_Painted",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "metal": 0.0,
+   "smooth": 0.19999998807907104,
+   "base": "distressed_painted_planks_baseColor_b.png",
+   "normal": "distressed_painted_planks_normal_n.png",
+   "mask": "distressed_painted_planks_arm_m.png",
+   "cut": false,
+   "glow": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "T_Raw",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "metal": 0.0,
+   "smooth": 0.19999998807907104,
+   "base": "raw_plank_wall_baseColor_b.png",
+   "normal": "raw_plank_wall_normal_n.png",
+   "mask": "raw_plank_wall_arm_m.png",
+   "cut": false,
+   "glow": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "T_Rust",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "metal": 0.0,
+   "smooth": 0.19999998807907104,
+   "base": "rusty_metal_05_baseColor_b.png",
+   "normal": "rusty_metal_05_normal_n.png",
+   "mask": "rusty_metal_05_arm_m.png",
+   "cut": false,
+   "glow": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "T_Weathered",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "metal": 0.0,
+   "smooth": 0.19999998807907104,
+   "base": "weathered_planks_baseColor_b.png",
+   "normal": "weathered_planks_normal_n.png",
+   "mask": "weathered_planks_arm_m.png",
+   "cut": false,
+   "glow": [
+    0,
+    0,
+    0
+   ]
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "mats": [
+  {
+   "name": "painted_wooden_bench",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "metal": 0.0,
+   "smooth": 0.5,
+   "base": "painted_wooden_bench_diff_b.png",
+   "normal": "painted_wooden_bench_nor_gl_n.png",
+   "mask": "painted_wooden_bench_rough_m.png",
+   "cut": false,
+   "glow": [
+    0,
+    0,
+    0
+   ]
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "mats": [
+  {
+   "name": "ceramic_vase_01",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "metal": 0.0,
+   "smooth": 0.5,
+   "base": "ceramic_vase_01_diff_b.png",
+   "normal": "ceramic_vase_01_nor_gl_n.png",
+   "mask": "ceramic_vase_01_metal-ceramic_vase_01_rough_m.png",
+   "cut": false,
+   "glow": [
+    0,
+    0,
+    0
+   ]
+  }
+ ]
+}

@@ -1,0 +1,213 @@
+{
+ "mats": [
+  {
+   "name": "KarimHat",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "metal": 0.0,
+   "smooth": 0.12000000476837158,
+   "base": "KarimHat_b.png",
+   "normal": "",
+   "mask": "",
+   "cut": false,
+   "glow": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "KarimHatBand",
+   "color": [
+    0.10499999672174454,
+    0.06650000065565109,
+    0.03849999979138374
+   ],
+   "metal": 0.0,
+   "smooth": 0.050000011920928955,
+   "base": "",
+   "normal": "",
+   "mask": "",
+   "cut": false,
+   "glow": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "Karim_Karim",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "metal": 0.0,
+   "smooth": 0.30000001192092896,
+   "base": "Karim_beard_b.png",
+   "normal": "",
+   "mask": "",
+   "cut": true,
+   "glow": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "Karim_eyebrowhair0",
+   "color": [
+    0.012000000104308128,
+    0.008999999612569809,
+    0.007000000216066837
+   ],
+   "metal": 0.0,
+   "smooth": 0.1499999761581421,
+   "base": "",
+   "normal": "",
+   "mask": "",
+   "cut": false,
+   "glow": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "Karim_eyebrowhair1",
+   "color": [
+    0.02879999950528145,
+    0.023099999874830246,
+    0.019300000742077827
+   ],
+   "metal": 0.0,
+   "smooth": 0.1499999761581421,
+   "base": "",
+   "normal": "",
+   "mask": "",
+   "cut": false,
+   "glow": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "Karim_eyebrowhair2",
+   "color": [
+    0.36000001430511475,
+    0.33000001311302185,
+    0.2849999964237213
+   ],
+   "metal": 0.0,
+   "smooth": 0.1499999761581421,
+   "base": "",
+   "normal": "",
+   "mask": "",
+   "cut": false,
+   "glow": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "Karim_eyelashes01",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "metal": 0.0,
+   "smooth": 0.30000001192092896,
+   "base": "eyelashes01_b.png",
+   "normal": "",
+   "mask": "",
+   "cut": true,
+   "glow": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "Karim_high-poly",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "metal": 0.0,
+   "smooth": 0.30000001192092896,
+   "base": "Karim_eye_b.png",
+   "normal": "",
+   "mask": "",
+   "cut": true,
+   "glow": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "Karim_male_worksuit01",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "metal": 0.0,
+   "smooth": 0.30000001192092896,
+   "base": "Karim_male_worksuit01_b.png",
+   "normal": "male_worksuit01_normal_n.png",
+   "mask": "",
+   "cut": true,
+   "glow": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "Karim_short02",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "metal": 0.0,
+   "smooth": 0.30000001192092896,
+   "base": "Karim_scalp_b.png",
+   "normal": "",
+   "mask": "",
+   "cut": true,
+   "glow": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "Karim_toigo_ankle_boots_male",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "metal": 0.0,
+   "smooth": 0.30000001192092896,
+   "base": "Karim_toigo_ankle_boots_male_b.png",
+   "normal": "BootsAnkle-norm_n.png",
+   "mask": "BootsAnkle-spec_m.png",
+   "cut": true,
+   "glow": [
+    0,
+    0,
+    0
+   ]
+  }
+ ]
+}

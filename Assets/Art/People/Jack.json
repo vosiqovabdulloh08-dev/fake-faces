@@ -1,0 +1,194 @@
+{
+ "mats": [
+  {
+   "name": "Jack_Jack",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "metal": 0.0,
+   "smooth": 0.30000001192092896,
+   "base": "Jack_beard_b.png",
+   "normal": "",
+   "mask": "",
+   "cut": true,
+   "glow": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "Jack_eyebrowhair0",
+   "color": [
+    0.05999999865889549,
+    0.03200000151991844,
+    0.01600000075995922
+   ],
+   "metal": 0.0,
+   "smooth": 0.1499999761581421,
+   "base": "",
+   "normal": "",
+   "mask": "",
+   "cut": false,
+   "glow": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "Jack_eyebrowhair1",
+   "color": [
+    0.11999999731779099,
+    0.06679999828338623,
+    0.036400001496076584
+   ],
+   "metal": 0.0,
+   "smooth": 0.1499999761581421,
+   "base": "",
+   "normal": "",
+   "mask": "",
+   "cut": false,
+   "glow": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "Jack_eyebrowhair2",
+   "color": [
+    0.36000001430511475,
+    0.33000001311302185,
+    0.2849999964237213
+   ],
+   "metal": 0.0,
+   "smooth": 0.1499999761581421,
+   "base": "",
+   "normal": "",
+   "mask": "",
+   "cut": false,
+   "glow": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "Jack_eyelashes01",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "metal": 0.0,
+   "smooth": 0.30000001192092896,
+   "base": "eyelashes01_b.png",
+   "normal": "",
+   "mask": "",
+   "cut": true,
+   "glow": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "Jack_high-poly",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "metal": 0.0,
+   "smooth": 0.30000001192092896,
+   "base": "Jack_eye_b.png",
+   "normal": "",
+   "mask": "",
+   "cut": true,
+   "glow": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "Jack_short01",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "metal": 0.0,
+   "smooth": 0.30000001192092896,
+   "base": "Jack_scalp_b.png",
+   "normal": "",
+   "mask": "",
+   "cut": true,
+   "glow": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "Jack_toigo_ankle_boots_male",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "metal": 0.0,
+   "smooth": 0.30000001192092896,
+   "base": "Jack_toigo_ankle_boots_male_b.png",
+   "normal": "BootsAnkle-norm_n.png",
+   "mask": "BootsAnkle-spec_m.png",
+   "cut": true,
+   "glow": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "Jack_toigo_fisherman_sweater",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "metal": 0.0,
+   "smooth": 0.30000001192092896,
+   "base": "Jack_toigo_fisherman_sweater_b.png",
+   "normal": "shirt-knit-NORM_n.png",
+   "mask": "",
+   "cut": true,
+   "glow": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "Jack_toigo_wool_pants",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "metal": 0.0,
+   "smooth": 0.30000001192092896,
+   "base": "Jack_toigo_wool_pants_b.png",
+   "normal": "",
+   "mask": "",
+   "cut": true,
+   "glow": [
+    0,
+    0,
+    0
+   ]
+  }
+ ]
+}

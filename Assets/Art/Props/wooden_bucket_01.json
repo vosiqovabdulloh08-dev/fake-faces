@@ -1,0 +1,23 @@
+{
+ "mats": [
+  {
+   "name": "wooden_bucket_01",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "metal": 0.0,
+   "smooth": 0.5,
+   "base": "wooden_bucket_01_diff_b.png",
+   "normal": "wooden_bucket_01_nor_gl_n.png",
+   "mask": "wooden_bucket_01_metal-wooden_bucket_01_rough_m.png",
+   "cut": false,
+   "glow": [
+    0,
+    0,
+    0
+   ]
+  }
+ ]
+}

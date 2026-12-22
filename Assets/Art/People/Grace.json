@@ -1,0 +1,232 @@
+{
+ "mats": [
+  {
+   "name": "GraceHat",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "metal": 0.0,
+   "smooth": 0.12000000476837158,
+   "base": "GraceHat_b.png",
+   "normal": "",
+   "mask": "",
+   "cut": false,
+   "glow": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "GraceHatBand",
+   "color": [
+    0.10499999672174454,
+    0.06650000065565109,
+    0.03849999979138374
+   ],
+   "metal": 0.0,
+   "smooth": 0.050000011920928955,
+   "base": "",
+   "normal": "",
+   "mask": "",
+   "cut": false,
+   "glow": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "Grace_Grace",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "metal": 0.0,
+   "smooth": 0.30000001192092896,
+   "base": "Grace_brow_b.png",
+   "normal": "",
+   "mask": "",
+   "cut": true,
+   "glow": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "Grace_afro01",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "metal": 0.0,
+   "smooth": 0.30000001192092896,
+   "base": "Grace_scalp_b.png",
+   "normal": "",
+   "mask": "",
+   "cut": true,
+   "glow": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "Grace_eyebrowhair0",
+   "color": [
+    0.009999999776482582,
+    0.00800000037997961,
+    0.007000000216066837
+   ],
+   "metal": 0.0,
+   "smooth": 0.1499999761581421,
+   "base": "",
+   "normal": "",
+   "mask": "",
+   "cut": false,
+   "glow": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "Grace_eyebrowhair1",
+   "color": [
+    0.02500000037252903,
+    0.021199999377131462,
+    0.019300000742077827
+   ],
+   "metal": 0.0,
+   "smooth": 0.1499999761581421,
+   "base": "",
+   "normal": "",
+   "mask": "",
+   "cut": false,
+   "glow": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "Grace_eyebrowhair2",
+   "color": [
+    0.36000001430511475,
+    0.33000001311302185,
+    0.2849999964237213
+   ],
+   "metal": 0.0,
+   "smooth": 0.1499999761581421,
+   "base": "",
+   "normal": "",
+   "mask": "",
+   "cut": false,
+   "glow": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "Grace_eyelashes01",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "metal": 0.0,
+   "smooth": 0.30000001192092896,
+   "base": "eyelashes01_b.png",
+   "normal": "",
+   "mask": "",
+   "cut": true,
+   "glow": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "Grace_female_elegantsuit01",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "metal": 0.0,
+   "smooth": 0.30000001192092896,
+   "base": "Grace_female_elegantsuit01_b.png",
+   "normal": "female_elegantsuit01_normal_n.png",
+   "mask": "",
+   "cut": true,
+   "glow": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "Grace_high-poly",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "metal": 0.0,
+   "smooth": 0.30000001192092896,
+   "base": "Grace_eye_b.png",
+   "normal": "",
+   "mask": "",
+   "cut": true,
+   "glow": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "Grace_toigo_ankle_boots_female",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "metal": 0.0,
+   "smooth": 0.30000001192092896,
+   "base": "Grace_toigo_ankle_boots_female_b.png",
+   "normal": "BootsAnkle-norm_n.png",
+   "mask": "BootsAnkle-spec_m.png",
+   "cut": true,
+   "glow": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "Grace_toigo_long_full_skirt",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "metal": 0.0,
+   "smooth": 0.30000001192092896,
+   "base": "Grace_toigo_long_full_skirt_b.png",
+   "normal": "",
+   "mask": "",
+   "cut": true,
+   "glow": [
+    0,
+    0,
+    0
+   ]
+  }
+ ]
+}

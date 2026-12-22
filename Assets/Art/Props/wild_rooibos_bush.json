@@ -1,0 +1,42 @@
+{
+ "mats": [
+  {
+   "name": "wild_rooibos_bush",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "metal": 0.0,
+   "smooth": 0.5,
+   "base": "wild_rooibos_bush_diff-wild_rooibos_bush_alpha_b.png",
+   "normal": "wild_rooibos_bush_nor_gl_n.png",
+   "mask": "wild_rooibos_bush_rough_m.png",
+   "cut": false,
+   "glow": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "wild_rooibos_bush_twigs",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "metal": 0.0,
+   "smooth": 0.5,
+   "base": "Image_3_b.png",
+   "normal": "wild_rooibos_bush_nor_gl_n.png",
+   "mask": "wild_rooibos_bush_rough_m.png",
+   "cut": true,
+   "glow": [
+    0,
+    0,
+    0
+   ]
+  }
+ ]
+}

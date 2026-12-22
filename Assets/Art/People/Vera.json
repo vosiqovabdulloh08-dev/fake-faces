@@ -1,0 +1,194 @@
+{
+ "mats": [
+  {
+   "name": "Vera_Vera",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "metal": 0.0,
+   "smooth": 0.30000001192092896,
+   "base": "Vera_brow_b.png",
+   "normal": "",
+   "mask": "",
+   "cut": true,
+   "glow": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "Vera_eyebrowhair0",
+   "color": [
+    0.20000000298023224,
+    0.18000000715255737,
+    0.1599999964237213
+   ],
+   "metal": 0.0,
+   "smooth": 0.1499999761581421,
+   "base": "",
+   "normal": "",
+   "mask": "",
+   "cut": false,
+   "glow": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "Vera_eyebrowhair1",
+   "color": [
+    0.38600000739097595,
+    0.3479999899864197,
+    0.3100000023841858
+   ],
+   "metal": 0.0,
+   "smooth": 0.1499999761581421,
+   "base": "",
+   "normal": "",
+   "mask": "",
+   "cut": false,
+   "glow": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "Vera_eyebrowhair2",
+   "color": [
+    0.36000001430511475,
+    0.33000001311302185,
+    0.2849999964237213
+   ],
+   "metal": 0.0,
+   "smooth": 0.1499999761581421,
+   "base": "",
+   "normal": "",
+   "mask": "",
+   "cut": false,
+   "glow": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "Vera_eyelashes01",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "metal": 0.0,
+   "smooth": 0.30000001192092896,
+   "base": "eyelashes01_b.png",
+   "normal": "",
+   "mask": "",
+   "cut": true,
+   "glow": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "Vera_female_elegantsuit01",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "metal": 0.0,
+   "smooth": 0.30000001192092896,
+   "base": "Vera_female_elegantsuit01_b.png",
+   "normal": "female_elegantsuit01_normal_n.png",
+   "mask": "",
+   "cut": true,
+   "glow": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "Vera_high-poly",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "metal": 0.0,
+   "smooth": 0.30000001192092896,
+   "base": "Vera_eye_b.png",
+   "normal": "",
+   "mask": "",
+   "cut": true,
+   "glow": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "Vera_ponytail01",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "metal": 0.0,
+   "smooth": 0.30000001192092896,
+   "base": "Vera_scalp_b.png",
+   "normal": "",
+   "mask": "",
+   "cut": true,
+   "glow": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "Vera_toigo_ankle_boots_female",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "metal": 0.0,
+   "smooth": 0.30000001192092896,
+   "base": "Vera_toigo_ankle_boots_female_b.png",
+   "normal": "BootsAnkle-norm_n.png",
+   "mask": "BootsAnkle-spec_m.png",
+   "cut": true,
+   "glow": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "Vera_toigo_long_full_skirt",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "metal": 0.0,
+   "smooth": 0.30000001192092896,
+   "base": "Vera_toigo_long_full_skirt_b.png",
+   "normal": "",
+   "mask": "",
+   "cut": true,
+   "glow": [
+    0,
+    0,
+    0
+   ]
+  }
+ ]
+}

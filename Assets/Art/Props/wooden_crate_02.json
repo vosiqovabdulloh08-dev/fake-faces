@@ -1,0 +1,23 @@
+{
+ "mats": [
+  {
+   "name": "wooden_crate_02",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "metal": 0.0,
+   "smooth": 0.5,
+   "base": "wooden_crate_02_diff_b.png",
+   "normal": "wooden_crate_02_nor_gl_n.png",
+   "mask": "wooden_crate_02_metal-wooden_crate_02_rough_m.png",
+   "cut": false,
+   "glow": [
+    0,
+    0,
+    0
+   ]
+  }
+ ]
+}

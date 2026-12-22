@@ -1,0 +1,80 @@
+{
+ "mats": [
+  {
+   "name": "T_Brown",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "metal": 0.0,
+   "smooth": 0.19999998807907104,
+   "base": "weathered_brown_planks_baseColor_b.png",
+   "normal": "weathered_brown_planks_normal_n.png",
+   "mask": "weathered_brown_planks_arm_m.png",
+   "cut": false,
+   "glow": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "T_Dark",
+   "color": [
+    0.012000000104308128,
+    0.009999999776482582,
+    0.008999999612569809
+   ],
+   "metal": 0.0,
+   "smooth": 0.0,
+   "base": "",
+   "normal": "",
+   "mask": "",
+   "cut": false,
+   "glow": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "T_Stone",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "metal": 0.0,
+   "smooth": 0.19999998807907104,
+   "base": "red_sandstone_wall_baseColor_b.png",
+   "normal": "red_sandstone_wall_normal_n.png",
+   "mask": "red_sandstone_wall_arm_m.png",
+   "cut": false,
+   "glow": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "T_Weathered",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "metal": 0.0,
+   "smooth": 0.19999998807907104,
+   "base": "weathered_planks_baseColor_b.png",
+   "normal": "weathered_planks_normal_n.png",
+   "mask": "weathered_planks_arm_m.png",
+   "cut": false,
+   "glow": [
+    0,
+    0,
+    0
+   ]
+  }
+ ]
+}

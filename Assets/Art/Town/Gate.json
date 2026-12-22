@@ -1,0 +1,99 @@
+{
+ "mats": [
+  {
+   "name": "T_Brown",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "metal": 0.0,
+   "smooth": 0.19999998807907104,
+   "base": "weathered_brown_planks_baseColor_b.png",
+   "normal": "weathered_brown_planks_normal_n.png",
+   "mask": "weathered_brown_planks_arm_m.png",
+   "cut": false,
+   "glow": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "T_Cream",
+   "color": [
+    0.800000011920929,
+    0.6600000262260437,
+    0.41999998688697815
+   ],
+   "metal": 0.0,
+   "smooth": 0.050000011920928955,
+   "base": "",
+   "normal": "",
+   "mask": "",
+   "cut": false,
+   "glow": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "T_Rust",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "metal": 0.0,
+   "smooth": 0.19999998807907104,
+   "base": "rusty_metal_05_baseColor_b.png",
+   "normal": "rusty_metal_05_normal_n.png",
+   "mask": "rusty_metal_05_arm_m.png",
+   "cut": false,
+   "glow": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "T_Stone",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "metal": 0.0,
+   "smooth": 0.19999998807907104,
+   "base": "red_sandstone_wall_baseColor_b.png",
+   "normal": "red_sandstone_wall_normal_n.png",
+   "mask": "red_sandstone_wall_arm_m.png",
+   "cut": false,
+   "glow": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "T_Weathered",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "metal": 0.0,
+   "smooth": 0.19999998807907104,
+   "base": "weathered_planks_baseColor_b.png",
+   "normal": "weathered_planks_normal_n.png",
+   "mask": "weathered_planks_arm_m.png",
+   "cut": false,
+   "glow": [
+    0,
+    0,
+    0
+   ]
+  }
+ ]
+}

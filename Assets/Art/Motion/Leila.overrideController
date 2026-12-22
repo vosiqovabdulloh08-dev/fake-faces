@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!221 &22100000
+AnimatorOverrideController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Leila
+  m_Controller: {fileID: 9100000, guid: e1d7c36bff63f5341b3738257189e39a, type: 2}
+  m_Clips:
+  - m_OriginalClip: {fileID: 4739212175764159955, guid: 31d92bcc3ac21bb478f537bae53fb797, type: 3}
+    m_OverrideClip: {fileID: -6685006991512726205, guid: 31d92bcc3ac21bb478f537bae53fb797, type: 3}
+  - m_OriginalClip: {fileID: -6734290245964081534, guid: 31d92bcc3ac21bb478f537bae53fb797, type: 3}
+    m_OverrideClip: {fileID: 9131689919962730932, guid: 31d92bcc3ac21bb478f537bae53fb797, type: 3}
+  - m_OriginalClip: {fileID: 8566940052009315487, guid: 31d92bcc3ac21bb478f537bae53fb797, type: 3}
+    m_OverrideClip: {fileID: -8846424307132718256, guid: 31d92bcc3ac21bb478f537bae53fb797, type: 3}

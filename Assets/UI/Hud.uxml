@@ -1,0 +1,35 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+  <ui:Style src="Hud.uss" />
+  <ui:VisualElement name="root" picking-mode="Ignore">
+    <ui:VisualElement name="tags" class="layer" picking-mode="Ignore" />
+    <ui:VisualElement name="hud" class="layer hidden" picking-mode="Ignore">
+      <ui:VisualElement name="card"><ui:Label name="cardHead" class="head" /><ui:Label name="s0" class="small-sign" /><ui:Label name="s1" class="small-sign" /><ui:Label name="s2" class="small-sign" /></ui:VisualElement>
+      <ui:VisualElement name="purse"><ui:Label name="coins" class="head shadow" /><ui:VisualElement class="row"><ui:Label text="Доверие" class="shadow dim" /><ui:VisualElement name="b0" class="badge" /><ui:VisualElement name="b1" class="badge" /><ui:VisualElement name="b2" class="badge" /></ui:VisualElement></ui:VisualElement>
+      <ui:Label name="valley" class="shadow hidden" />
+      <ui:Label name="hint" class="key hidden" />
+      <ui:VisualElement name="top"><ui:Label name="goal" class="bold shadow" /><ui:VisualElement name="escape" class="center hidden"><ui:VisualElement name="escapeBox"><ui:VisualElement name="escapeBar" /></ui:VisualElement><ui:Label name="escapeText" class="shadow" /></ui:VisualElement></ui:VisualElement>
+      <ui:VisualElement name="cross" />
+      <ui:VisualElement name="who" class="hidden"><ui:Label name="whoName" class="bold shadow" /><ui:VisualElement name="whoKeys" class="row"><ui:Label name="whoAccuse" text="1  обвинить" class="key" /><ui:Label text="Q  сканер" class="key" /></ui:VisualElement></ui:VisualElement>
+      <ui:VisualElement name="say" class="off"><ui:Label name="sayText" /></ui:VisualElement>
+      <ui:VisualElement name="stamina"><ui:Label text="Силы" class="shadow" /><ui:VisualElement class="track"><ui:VisualElement name="staminaBar" /></ui:VisualElement></ui:VisualElement>
+      <ui:VisualElement name="tools">
+        <ui:VisualElement name="tScan" class="tool"><ui:Label text="Q" class="bold" /><ui:Label text="Сканер" /><ui:VisualElement class="track"><ui:VisualElement class="fill" /></ui:VisualElement></ui:VisualElement>
+        <ui:VisualElement name="tAct" class="tool"><ui:Label text="1" class="bold" /><ui:Label name="actText" text="Обвинить" /><ui:VisualElement class="track"><ui:VisualElement class="fill" /></ui:VisualElement></ui:VisualElement>
+      </ui:VisualElement>
+    </ui:VisualElement>
+    <ui:VisualElement name="title" class="layer">
+      <ui:VisualElement><ui:Label name="name" text="Чужие лица" class="head" /><ui:Label name="idea" text="Робот-беглец надел лицо одного из жителей. Узнай его по трём приметам, догони, подстрели и арестуй. За воротами ждут лошади, скачки, тир и сундуки." class="shadow" /></ui:VisualElement>
+      <ui:VisualElement>
+        <ui:VisualElement class="keys"><ui:Label text="Стрелки" class="key" /><ui:Label text="ходьба" class="hint shadow" /><ui:Label text="1" class="key" /><ui:Label text="обвинить, стрелять, арестовать" class="hint shadow" /><ui:Label text="Q" class="key" /><ui:Label text="сканер" class="hint shadow" /><ui:Label text="Shift" class="key" /><ui:Label text="бег" class="hint shadow" /><ui:Label text="Пробел" class="key" /><ui:Label text="перекат" class="hint shadow" /><ui:Label text="2" class="key" /><ui:Label text="сесть на лошадь, слезть" class="hint shadow" /><ui:Label text="Esc" class="key" /><ui:Label text="пауза" class="hint shadow" /></ui:VisualElement>
+        <ui:VisualElement class="row" style="margin-top: 26px;"><ui:Button name="play" text="Начать охоту" /><ui:Button name="quit0" text="Выйти" /></ui:VisualElement>
+        <ui:Label name="credits" text="Музыка: Kevin MacLeod (incompetech.com), CC BY 4.0. Голоса живых людей: Tatoeba: fjay69, Inego, EugeneGS, Alex_M (CC BY 4.0), Shady_arc (CC BY-NC 4.0), retr0ra1n (CC0); RESD Aniemore (MIT)" class="shadow" />
+      </ui:VisualElement>
+    </ui:VisualElement>
+    <ui:VisualElement name="poster" class="layer center hidden" picking-mode="Ignore">
+      <ui:VisualElement name="paper" class="paper"><ui:Label name="wantedHead" text="РАЗЫСКИВАЕТСЯ" class="head" /><ui:Label name="alias" class="head" /><ui:VisualElement name="face"><ui:Label text="?" class="head" /></ui:VisualElement><ui:Label text="Особые приметы" /><ui:Label name="p0" class="sign bold" /><ui:Label name="p1" class="sign bold" /><ui:Label name="p2" class="sign bold" /><ui:Label name="reward" class="head" /><ui:Label name="posterGo" text="Enter: выйти на улицу" /></ui:VisualElement>
+    </ui:VisualElement>
+    <ui:VisualElement name="pause" class="layer center hidden"><ui:VisualElement class="panel"><ui:Label text="Пауза" class="head panel-head" /><ui:Slider name="music" label="Музыка" low-value="0" high-value="1" /><ui:Slider name="sound" label="Звуки" low-value="0" high-value="1" /><ui:Slider name="mouse" label="Мышь" low-value="0.3" high-value="2.5" /><ui:Slider name="shake" label="Тряска камеры" low-value="0" high-value="1" /><ui:Button name="resume" text="Продолжить" /><ui:Button name="again0" text="Начать заново" /><ui:Button name="quit1" text="Выйти" /></ui:VisualElement></ui:VisualElement>
+    <ui:VisualElement name="end" class="layer center hidden"><ui:VisualElement class="panel"><ui:Label name="endHead" class="head panel-head" /><ui:Label name="stats" /><ui:Button name="again1" text="Ещё раз (R)" /><ui:Button name="toTitle" text="В меню" /></ui:VisualElement></ui:VisualElement>
+    <ui:VisualElement name="fade" class="layer" picking-mode="Ignore" />
+  </ui:VisualElement>
+</ui:UXML>

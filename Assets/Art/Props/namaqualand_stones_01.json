@@ -1,0 +1,23 @@
+{
+ "mats": [
+  {
+   "name": "namaqualand_stones_01",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "metal": 0.0,
+   "smooth": 0.5,
+   "base": "namaqualand_stones_01_diff_b.png",
+   "normal": "namaqualand_stones_01_nor_gl_n.png",
+   "mask": "namaqualand_stones_01_rough_m.png",
+   "cut": false,
+   "glow": [
+    0,
+    0,
+    0
+   ]
+  }
+ ]
+}

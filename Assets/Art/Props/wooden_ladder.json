@@ -1,0 +1,23 @@
+{
+ "mats": [
+  {
+   "name": "wooden_ladder",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "metal": 0.0,
+   "smooth": 0.5,
+   "base": "wooden_ladder_diff_b.png",
+   "normal": "wooden_ladder_nor_gl_n.png",
+   "mask": "wooden_ladder_metal-wooden_ladder_rough_m.png",
+   "cut": false,
+   "glow": [
+    0,
+    0,
+    0
+   ]
+  }
+ ]
+}

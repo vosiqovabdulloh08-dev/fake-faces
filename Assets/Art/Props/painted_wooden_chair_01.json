@@ -1,0 +1,23 @@
+{
+ "mats": [
+  {
+   "name": "painted_wooden_chair_01",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "metal": 0.0,
+   "smooth": 0.5,
+   "base": "painted_wooden_chair_01_diff_b.png",
+   "normal": "painted_wooden_chair_01_nor_gl_n.png",
+   "mask": "painted_wooden_chair_01_metal-painted_wooden_chair_01_rough_m.png",
+   "cut": false,
+   "glow": [
+    0,
+    0,
+    0
+   ]
+  }
+ ]
+}

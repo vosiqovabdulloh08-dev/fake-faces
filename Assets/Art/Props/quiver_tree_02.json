@@ -1,0 +1,23 @@
+{
+ "mats": [
+  {
+   "name": "quiver_tree_02",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "metal": 0.0,
+   "smooth": 0.5,
+   "base": "quiver_tree_02_diff_b.png",
+   "normal": "quiver_tree_02_nor_gl_n.png",
+   "mask": "quiver_tree_02_rough_m.png",
+   "cut": false,
+   "glow": [
+    0,
+    0,
+    0
+   ]
+  }
+ ]
+}

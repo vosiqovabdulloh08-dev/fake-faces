@@ -1,0 +1,23 @@
+{
+ "mats": [
+  {
+   "name": "wicker_basket_01",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "metal": 0.0,
+   "smooth": 0.5,
+   "base": "wicker_basket_01_diff_b.png",
+   "normal": "wicker_basket_01_nor_gl_n.png",
+   "mask": "wicker_basket_01_rough_m.png",
+   "cut": false,
+   "glow": [
+    0,
+    0,
+    0
+   ]
+  }
+ ]
+}

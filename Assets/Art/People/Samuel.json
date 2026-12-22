@@ -1,0 +1,213 @@
+{
+ "mats": [
+  {
+   "name": "SamuelHat",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "metal": 0.0,
+   "smooth": 0.12000000476837158,
+   "base": "SamuelHat_b.png",
+   "normal": "",
+   "mask": "",
+   "cut": false,
+   "glow": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "SamuelHatBand",
+   "color": [
+    0.02449999935925007,
+    0.020999999716877937,
+    0.01924999989569187
+   ],
+   "metal": 0.0,
+   "smooth": 0.050000011920928955,
+   "base": "",
+   "normal": "",
+   "mask": "",
+   "cut": false,
+   "glow": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "Samuel_Samuel",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "metal": 0.0,
+   "smooth": 0.30000001192092896,
+   "base": "Samuel_beard_b.png",
+   "normal": "",
+   "mask": "",
+   "cut": true,
+   "glow": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "Samuel_eyebrowhair0",
+   "color": [
+    0.029999999329447746,
+    0.02800000086426735,
+    0.027000000700354576
+   ],
+   "metal": 0.0,
+   "smooth": 0.1499999761581421,
+   "base": "",
+   "normal": "",
+   "mask": "",
+   "cut": false,
+   "glow": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "Samuel_eyebrowhair1",
+   "color": [
+    0.06300000101327896,
+    0.05920000001788139,
+    0.05730000138282776
+   ],
+   "metal": 0.0,
+   "smooth": 0.1499999761581421,
+   "base": "",
+   "normal": "",
+   "mask": "",
+   "cut": false,
+   "glow": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "Samuel_eyebrowhair2",
+   "color": [
+    0.36000001430511475,
+    0.33000001311302185,
+    0.2849999964237213
+   ],
+   "metal": 0.0,
+   "smooth": 0.1499999761581421,
+   "base": "",
+   "normal": "",
+   "mask": "",
+   "cut": false,
+   "glow": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "Samuel_eyelashes01",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "metal": 0.0,
+   "smooth": 0.30000001192092896,
+   "base": "eyelashes01_b.png",
+   "normal": "",
+   "mask": "",
+   "cut": true,
+   "glow": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "Samuel_high-poly",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "metal": 0.0,
+   "smooth": 0.30000001192092896,
+   "base": "Samuel_eye_b.png",
+   "normal": "",
+   "mask": "",
+   "cut": true,
+   "glow": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "Samuel_male_elegantsuit01",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "metal": 0.0,
+   "smooth": 0.30000001192092896,
+   "base": "Samuel_male_elegantsuit01_b.png",
+   "normal": "",
+   "mask": "",
+   "cut": true,
+   "glow": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "Samuel_shoes04",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "metal": 0.0,
+   "smooth": 0.30000001192092896,
+   "base": "Samuel_shoes04_b.png",
+   "normal": "shoes04_normal_n.png",
+   "mask": "",
+   "cut": true,
+   "glow": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "Samuel_short04",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "metal": 0.0,
+   "smooth": 0.30000001192092896,
+   "base": "Samuel_scalp_b.png",
+   "normal": "",
+   "mask": "",
+   "cut": true,
+   "glow": [
+    0,
+    0,
+    0
+   ]
+  }
+ ]
+}

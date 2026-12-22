@@ -1,0 +1,23 @@
+{
+ "mats": [
+  {
+   "name": "dead_quiver_trunk",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "metal": 0.0,
+   "smooth": 0.5,
+   "base": "dead_quiver_trunk_diff_b.png",
+   "normal": "dead_quiver_trunk_nor_gl_n.png",
+   "mask": "dead_quiver_trunk_rough_m.png",
+   "cut": false,
+   "glow": [
+    0,
+    0,
+    0
+   ]
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "mats": [
+  {
+   "name": "treasure_chest",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "metal": 0.0,
+   "smooth": 0.5,
+   "base": "treasure_chest_diff_b.png",
+   "normal": "treasure_chest_nor_gl_n.png",
+   "mask": "treasure_chest_metal-treasure_chest_rough_m.png",
+   "cut": false,
+   "glow": [
+    0,
+    0,
+    0
+   ]
+  }
+ ]
+}

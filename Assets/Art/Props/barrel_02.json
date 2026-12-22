@@ -1,0 +1,23 @@
+{
+ "mats": [
+  {
+   "name": "Barrel_02",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "metal": 0.0,
+   "smooth": 0.5,
+   "base": "Barrel_02_diff_b.png",
+   "normal": "Barrel_02_nor_gl_n.png",
+   "mask": "Barrel_02_metallic-Barrel_02_roughness_m.png",
+   "cut": false,
+   "glow": [
+    0,
+    0,
+    0
+   ]
+  }
+ ]
+}

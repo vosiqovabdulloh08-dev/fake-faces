@@ -1,0 +1,80 @@
+{
+ "mats": [
+  {
+   "name": "HorseHair",
+   "color": [
+    0.012000000104308128,
+    0.008999999612569809,
+    0.00800000037997961
+   ],
+   "metal": 0.0,
+   "smooth": 0.10000002384185791,
+   "base": "",
+   "normal": "",
+   "mask": "",
+   "cut": false,
+   "glow": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "SaddleBlanket",
+   "color": [
+    0.1599999964237213,
+    0.03500000014901161,
+    0.029999999329447746
+   ],
+   "metal": 0.0,
+   "smooth": 0.050000011920928955,
+   "base": "",
+   "normal": "",
+   "mask": "",
+   "cut": false,
+   "glow": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "SaddleLeather",
+   "color": [
+    0.10000000149011612,
+    0.041999999433755875,
+    0.017999999225139618
+   ],
+   "metal": 0.0,
+   "smooth": 0.5,
+   "base": "",
+   "normal": "",
+   "mask": "",
+   "cut": false,
+   "glow": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "horse",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "metal": 0.0,
+   "smooth": 0.5,
+   "base": "horse_color_b.png",
+   "normal": "horse_normalgl_n.png",
+   "mask": "horse_orm_m.png",
+   "cut": false,
+   "glow": [
+    0,
+    0,
+    0
+   ]
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "mats": [
+  {
+   "name": "Revolver",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "metal": 1.0,
+   "smooth": 0.0,
+   "base": "Image_0_b.png",
+   "normal": "",
+   "mask": "",
+   "cut": false,
+   "glow": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "RevolverDark",
+   "color": [
+    0.029999999329447746,
+    0.029999999329447746,
+    0.029999999329447746
+   ],
+   "metal": 0.0,
+   "smooth": 0.5,
+   "base": "",
+   "normal": "",
+   "mask": "",
+   "cut": false,
+   "glow": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "RevolverSteel",
+   "color": [
+    0.30000001192092896,
+    0.28999999165534973,
+    0.2800000011920929
+   ],
+   "metal": 1.0,
+   "smooth": 0.7199999988079071,
+   "base": "",
+   "normal": "",
+   "mask": "",
+   "cut": false,
+   "glow": [
+    0,
+    0,
+    0
+   ]
+  }
+ ]
+}

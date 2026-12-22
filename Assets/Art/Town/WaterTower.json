@@ -1,0 +1,99 @@
+{
+ "mats": [
+  {
+   "name": "T_Brown",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "metal": 0.0,
+   "smooth": 0.19999998807907104,
+   "base": "weathered_brown_planks_baseColor_b.png",
+   "normal": "weathered_brown_planks_normal_n.png",
+   "mask": "weathered_brown_planks_arm_m.png",
+   "cut": false,
+   "glow": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "T_Grey",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "metal": 0.0,
+   "smooth": 0.19999998807907104,
+   "base": "wood_planks_grey_baseColor_b.png",
+   "normal": "wood_planks_grey_normal_n.png",
+   "mask": "wood_planks_grey_arm_m.png",
+   "cut": false,
+   "glow": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "T_Iron",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "metal": 0.0,
+   "smooth": 0.19999998807907104,
+   "base": "rusty_corrugated_iron_baseColor_b.png",
+   "normal": "rusty_corrugated_iron_normal_n.png",
+   "mask": "rusty_corrugated_iron_arm_m.png",
+   "cut": false,
+   "glow": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "T_Rust",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "metal": 0.0,
+   "smooth": 0.19999998807907104,
+   "base": "rusty_metal_05_baseColor_b.png",
+   "normal": "rusty_metal_05_normal_n.png",
+   "mask": "rusty_metal_05_arm_m.png",
+   "cut": false,
+   "glow": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "T_Weathered",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "metal": 0.0,
+   "smooth": 0.19999998807907104,
+   "base": "weathered_planks_baseColor_b.png",
+   "normal": "weathered_planks_normal_n.png",
+   "mask": "weathered_planks_arm_m.png",
+   "cut": false,
+   "glow": [
+    0,
+    0,
+    0
+   ]
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "mats": [
+  {
+   "name": "Lantern_01_brass",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "metal": 0.0,
+   "smooth": 0.5,
+   "base": "Lantern_01_brass_diff_b.png",
+   "normal": "Lantern_01_brass_nor_gl_n.png",
+   "mask": "Lantern_01_brass_metallic-Lantern_01_brass_roughness_m.png",
+   "cut": false,
+   "glow": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "Lantern_01_glass",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "metal": 0.0,
+   "smooth": 0.5,
+   "base": "Image_3_b.png",
+   "normal": "Lantern_01_brass_nor_gl_n.png",
+   "mask": "Lantern_01_brass_metallic-Lantern_01_brass_roughness_m.png",
+   "cut": true,
+   "glow": [
+    0,
+    0,
+    0
+   ]
+  }
+ ]
+}
